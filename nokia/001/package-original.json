@@ -1,0 +1,19 @@
+{
+  "name": "miles2smiles",
+  "version": "1.0.0",
+  "description": "Production-grade ride-sharing app",
+  "private": true,
+  "scripts": {
+    "install:shared": "cd packages/shared && npm install",
+    "install:ui": "cd packages/ui && npm install",
+    "install:server": "cd apps/server && npm install",
+    "install:mobile": "cd apps/mobile && npm install",
+    "install:all": "npm run install:shared && npm run install:ui && npm run install:server && npm run install:mobile",
+    "dev:mobile": "cd apps/mobile && npm run start",
+    "dev:server": "cd apps/server && npm run dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "prettier": "^3.2.5"
+  }
+}

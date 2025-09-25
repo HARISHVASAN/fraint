@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>ENGG VASAN VIEWS</title>
+    <link rel="icon" type="image/x-icon" href="/TOOLS/favicon.ico">
+
+      <!--CSS file-->
+
+      <script src="https://cdn.tailwindcss.com"></script>
+
+      <!--FONT OUTFIT-->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+      <!--FONT ROBOTO-->
+  
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link
+          href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet">
+</head>
+<body class="bg-teal-700">
+    <!--NAV BAR-->
+    <div class="bg-black h-24 flex items-center justify-between px-10">
+        <!--TITLE & LOGO-->
+        <div class="flex items-center gap-4">
+            <img src="/TOOLS/39ea4230-07f5-402b-a724-ba52a949fb9c.png" alt="vasa0" class="w-12 h-12">
+            <h1 class="text-neutral-400 text-[50px] font-[roboto]">VasaN Views</h1>
+        </div>
+        <!--OTHER OPTION IN NAV BAR-->
+        <ul class="text-neutral-400 flex flex-row space-x-6">
+        <!--HOME-->
+            <li >
+                <a href="index.html" class="hover:text-slate-300 hover:font-semibold">
+                    Home
+                </a>
+            </li>
+        <!--ABOUT US-->
+            <li >
+                <a href="index.html" class="hover:text-slate-300 hover:font-semibold">
+                    About US
+                </a>
+                
+            </li>
+        <!-- ENGINEERING -->
+        <li class="relative">
+            <button onclick="toggleDropdown()"
+                class="hover:text-slate-300 hover:font-semibold focus:outline-none flex items-center gap-1">
+                Engineering
+                <svg id="arrow" class="w-4 h-4 transform transition-transform duration-300" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+            <!-- Dropdown menu -->
+            <ul id="dropdownMenu"
+                class="absolute hidden bg-black text-neutral-400 mt-2 rounded shadow-lg w-40 transition-all duration-300 ease-in-out transform opacity-0 translate-y-2">
+                <li><a href="engg.html" class="block px-4 py-2 hover:bg-gray-700">Videos</a></li>
+                <li><a href="pdfpage.html" class="block px-4 py-2 hover:bg-gray-700">PDF</a></li>
+                <!-- UPDATED PDF LINK -->
+                <li><a href="choice-list.html" class="block px-4 py-2 hover:bg-gray-700">Choice List</a></li>
+            </ul>
+        </li>
+
+
+        <!--NEET UG-->
+        <li>
+            <a href="neetug.html"  class="hover:text-slate-300 hover:font-semibold">
+                NEET UG
+            </a>
+        </li>
+            
+        <!--NEET PG-->
+        <li>
+            <a href="neetpg.HTML"  class="hover:text-slate-300 hover:font-semibold">
+                NEET PG
+            </a>
+        </li>
+            
+        </ul>
+    </div>
+    <!--YOUTUBE VIDEOS-->
+    <div  >
+       
+        <div class="max-w-sm mx-auto my-6 mt-10">
+            <a href="https://www.youtube.com/watch?v=iVfHDP2VXVw" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.youtube.com/vi/iVfHDP2VXVw/hqdefault.jpg" alt="VasanIMG-1" class="rounded-lg shadow-lg hover:opacity-80 transition">
+            </a>
+        </div>
+        <div class="max-w-sm mx-auto my-6 mt-10">
+            <a href="https://youtu.be/bshAIR7AAco?feature=shared" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.youtube.com/vi/bshAIR7AAco/hqdefault.jpg" alt="VasanIMG-1" class="rounded-lg shadow-lg hover:opacity-80 transition">
+            </a>
+        </div>
+        
+        
+        
+        
+    </div>
+
+</body>
+</html>

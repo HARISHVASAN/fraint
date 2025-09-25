@@ -1,0 +1,200 @@
+# Miles2Smiles Development Rules
+
+## Code Quality Standards
+
+### TypeScript
+- Always use TypeScript strict mode with comprehensive type definitions
+- No `any` types allowed - use proper type definitions
+- Implement comprehensive error handling with typed errors
+- Use discriminated unions for state management
+- Prefer type guards and type assertions over type casting
+
+### Performance Best Practices
+- Use React.memo, useCallback, and useMemo for optimization
+- Implement lazy loading for routes and components
+- Optimize bundle size with code splitting
+- Use FlatList for large lists with proper virtualization
+- Implement proper memory management and cleanup
+- Target 60fps animations with react-native-reanimated
+
+### Testing Requirements
+- Maintain 90%+ test coverage across all packages
+- Write unit tests for all utility functions and hooks
+- Implement integration tests for API endpoints
+- Use Detox for E2E testing of critical user journeys
+- Include performance testing for mobile app
+- Mock external dependencies properly
+
+### Architecture Patterns
+- Use atomic design principles for component architecture
+- Implement compound components and render props patterns
+- Create custom hooks with proper dependency arrays
+- Follow separation of concerns (UI, business logic, data)
+- Use dependency injection for services
+
+## Security Standards
+
+### Authentication & Authorization
+- Implement Supabase Auth with phone OTP verification
+- Use biometric authentication (Touch ID/Face ID) where available
+- Implement proper session management with token refresh
+- Use secure storage for sensitive data (Keychain/Keystore)
+- Implement rate limiting and brute force protection
+
+### Data Protection
+- Encrypt sensitive data at rest and in transit
+- Implement input validation and sanitization
+- Use certificate pinning for API communications
+- Follow OWASP Mobile Top 10 security guidelines
+- Implement proper error handling without exposing sensitive information
+
+### Payment Security
+- Use Razorpay with PCI compliance
+- Implement fraud detection mechanisms
+- Secure payment token handling
+- Implement proper audit trails for financial transactions
+
+## Error Handling & Monitoring
+
+### Error Boundaries
+- Implement React Error Boundaries for graceful error recovery
+- Use Sentry for crash reporting and error tracking
+- Implement comprehensive logging with structured data
+- Set up performance monitoring and alerting
+- Create user-friendly error messages
+
+### Monitoring
+- Implement real user monitoring (RUM)
+- Set up performance budgets and monitoring
+- Use automated performance testing
+- Monitor API response times and error rates
+- Track business metrics and user behavior
+
+## Accessibility Standards
+
+### WCAG 2.1 AA Compliance
+- Implement proper semantic markup
+- Provide screen reader support
+- Ensure proper color contrast ratios
+- Support keyboard navigation
+- Provide alternative text for images
+- Implement focus management
+
+### Mobile Accessibility
+- Support VoiceOver (iOS) and TalkBack (Android)
+- Implement proper touch targets (44pt minimum)
+- Support dynamic type scaling
+- Provide haptic feedback where appropriate
+
+## Code Style & Standards
+
+### ESLint Configuration
+- Use strict ESLint rules with no warnings allowed
+- Implement pre-commit hooks with lint-staged
+- Use Prettier for consistent code formatting
+- Enforce import ordering and unused import removal
+- Use consistent naming conventions
+
+### Git Workflow
+- Use conventional commits for commit messages
+- Implement branch protection rules
+- Require code reviews for all changes
+- Use semantic versioning for releases
+- Maintain clean commit history
+
+## Performance Requirements
+
+### Mobile App Performance
+- Target 60fps for all animations
+- Keep bundle size under 50MB
+- Implement proper image optimization
+- Use lazy loading for non-critical components
+- Optimize memory usage and prevent leaks
+
+### Backend Performance
+- Target <200ms response times for API calls
+- Implement proper database indexing
+- Use connection pooling for database connections
+- Implement caching strategies with Redis
+- Monitor and optimize query performance
+
+## Documentation Standards
+
+### Code Documentation
+- Document all public APIs with JSDoc
+- Maintain architectural decision records (ADRs)
+- Keep README files up to date
+- Document deployment procedures
+- Provide troubleshooting guides
+
+### API Documentation
+- Use OpenAPI/Swagger for API documentation
+- Document all endpoints with examples
+- Provide SDK documentation
+- Maintain changelog for API changes
+
+## Deployment & DevOps
+
+### CI/CD Pipeline
+- Implement automated testing in CI pipeline
+- Use EAS Build for mobile app builds
+- Implement automated deployment to staging
+- Require manual approval for production deployments
+- Implement rollback procedures
+
+### Environment Management
+- Use environment-specific configurations
+- Implement feature flags for gradual rollouts
+- Maintain separate staging and production environments
+- Use infrastructure as code (IaC)
+
+## Business Logic Standards
+
+### Ride Management
+- Implement proper ride state management
+- Handle edge cases (cancellations, disputes)
+- Implement surge pricing algorithms
+- Provide real-time driver matching
+- Implement proper fare calculation
+
+### Payment Processing
+- Handle payment failures gracefully
+- Implement proper refund procedures
+- Maintain transaction audit trails
+- Implement commission calculations
+- Support multiple payment methods
+
+## Quality Assurance
+
+### Code Review Process
+- Require at least 2 approvals for production changes
+- Review for security vulnerabilities
+- Check performance implications
+- Verify test coverage
+- Ensure documentation updates
+
+### Testing Strategy
+- Unit tests for all business logic
+- Integration tests for API endpoints
+- E2E tests for critical user flows
+- Performance tests for mobile app
+- Security tests for authentication flows
+
+## Compliance & Legal
+
+### Data Privacy
+- Implement GDPR compliance
+- Provide data export and deletion features
+- Implement proper consent management
+- Maintain data processing records
+- Implement privacy by design principles
+
+### Financial Compliance
+- Maintain PCI DSS compliance
+- Implement proper audit trails
+- Support financial reporting requirements
+- Implement fraud detection
+- Maintain transaction reconciliation
+
+Remember: These rules are designed to ensure enterprise-grade quality, security, and performance. Always prioritize user safety, data protection, and system reliability over development speed.
+

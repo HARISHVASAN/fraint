@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Global print styles */
+@media print {
+  body {
+    background-color: white;
+  }
+  
+  .App-header {
+    display: none !important;
+  }
+  
+  .action-buttons {
+    display: none !important;
+  }
+  
+  .batch-header {
+    background-color: transparent !important;
+    border: none !important;
+  }
+  
+  .timetable-table {
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+  
+  .batch-section {
+    page-break-after: always;
+  }
+  
+  .batch-section:last-child {
+    page-break-after: avoid;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .timetable-container {
+    padding: 0 10px;
+  }
+  
+  .batch-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .timetable-table {
+    font-size: 12px;
+  }
+  
+  .timetable-table th,
+  .timetable-table td {
+    padding: 4px;
+  }
+  
+  .period-cell {
+    min-width: 80px;
+    height: 50px;
+  }
+  
+  .subject-name {
+    font-size: 12px;
+  }
+  
+  .faculty-name {
+    font-size: 10px;
+  }
+  
+  .classroom-name {
+    font-size: 9px;
+  }
+}
+
+/* Scrollbar styling */
+.timetable-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.timetable-grid::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.timetable-grid::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.timetable-grid::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Animation for loading */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.timetable-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Focus styles for accessibility */
+button:focus {
+  outline: 2px solid #4CAF50;
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .timetable-table th {
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .period-cell {
+    border: 2px solid #000;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .timetable-container {
+    animation: none;
+  }
+}

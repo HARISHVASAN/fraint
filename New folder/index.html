@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Timer - Stopwatch App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1 class="app-title">Varipuli Timer</h1>
+            <p class="app-subtitle">Varipuli Vasan</p>
+        </header>
+
+        <main class="timer-main">
+            <div class="timer-card">
+                <div class="timer-display-section">
+                    <div class="timer-display" id="timerDisplay">00:00:00</div>
+                    <div class="timer-status" id="timerStatus">Ready</div>
+                </div>
+
+                <div class="timer-controls">
+                    <button class="btn btn--primary btn--lg timer-btn" id="startStopBtn">
+                        <span class="btn-icon">▶</span>
+                        <span class="btn-text">Start</span>
+                    </button>
+                    <button class="btn btn--secondary btn--lg timer-btn" id="resetBtn">
+                        <span class="btn-icon">↻</span>
+                        <span class="btn-text">Reset</span>
+                    </button>
+                </div>
+
+                <div class="last-time-section">
+                    <h3 class="last-time-title">Last Run Time</h3>
+                    <div class="last-time-display" id="lastTimeDisplay">--:--:--</div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Built with precision timing for professional use</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

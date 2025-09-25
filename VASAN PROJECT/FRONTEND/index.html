@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VASAN VIEWS</title>
+    <link rel="icon" type="image/x-icon" href="/TOOLS/favicon.ico">
+
+    <!--CSS file-->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!--FONT OUTFIT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!--FONT ROBOTO-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+
+</head>
+
+<body class="bg-blue-300">
+    <!--NAV BAR-->
+    <div class="bg-black h-24 flex items-center justify-between px-100">
+        <!--TITLE & LOGO-->
+        <div class="flex items-center gap-4">
+            <img src="/TOOLS/39ea4230-07f5-402b-a724-ba52a949fb9c.png" alt="vasa0" class="w-12 h-12">
+            <h1 class="text-neutral-400 text-[50px] font-[roboto]">VasaN Views</h1>
+        </div>
+        <!--OTHER OPTION IN NAV BAR-->
+        <ul class="text-neutral-400 flex flex-row space-x-6">
+            <!--HOME-->
+            <li>
+                <a href="index.html" class="hover:text-slate-300 hover:font-semibold">
+                    Home
+                </a>
+            </li>
+            <!--ABOUT US-->
+            <li>
+                <a href="index.html" class="hover:text-slate-300 hover:font-semibold">
+                    About US
+                </a>
+
+            </li>
+
+            <!-- ENGINEERING -->
+            <li class="relative">
+                <button onclick="toggleDropdown()"
+                    class="hover:text-slate-300 hover:font-semibold focus:outline-none flex items-center gap-1">
+                    Engineering
+                    <svg id="arrow" class="w-4 h-4 transform transition-transform duration-300" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <!-- Dropdown menu -->
+                <ul id="dropdownMenu"
+                    class="absolute hidden bg-black text-neutral-400 mt-2 rounded shadow-lg w-40 transition-all duration-300 ease-in-out transform opacity-0 translate-y-2">
+                    <li><a href="engg.html" class="block px-4 py-2 hover:bg-gray-700">Videos</a></li>
+                    <li><a href="pdfpage.html" class="block px-4 py-2 hover:bg-gray-700">PDF</a></li>
+                    <!-- UPDATED PDF LINK -->
+                    <li><a href="choice-list.html" class="block px-4 py-2 hover:bg-gray-700">Choice List</a></li>
+                </ul>
+            </li>
+
+
+
+
+            <!--NEET UG-->
+            <li>
+                <a href="neetug.html" class="hover:text-slate-300 hover:font-semibold">
+                    NEET UG
+                </a>
+            </li>
+
+            <!--NEET PG-->
+            <li>
+                <a href="neetpg.HTML" class="hover:text-slate-300 hover:font-semibold">
+                    NEET PG
+                </a>
+            </li>
+
+        </ul>
+    </div>
+    <!--CONTENTS flex flex-col items-center mt-10-->
+    <div class="">
+
+        <div class=" text-black mt-10 px-6 max-w-2xl    ">
+            <h2 class="text-3xl font-bold">Welcome to Vasan Views</h2>
+            <p class="text-lg font-semibold mt-2">V. Srinivasa Murugan</p>
+            <p class="text-md italic">Career Guidance Analyst</p>
+
+            <h3 class="text-2xl font-bold mt-6">Our Goal</h3>
+            <p class="text-xl font-semibold text-yellow-300">“TO REACH EVERYTHING TO EVERYONE”</p>
+
+            <p class="mt-4 text-lg">
+                We purposely designed this channel to create awareness about educational counseling.
+                We are here to update the information and data regarding Medical, Engineering, and
+                Paramedical Counseling and make sure everyone stays informed.
+            </p>
+
+            <p class="mt-4 text-lg">
+                Our mission is to empower people with the latest updates and help them make their
+                own informed decisions about their education and career paths.
+            </p>
+        </div>
+        <script>
+            function toggleDropdown() {
+                const menu = document.getElementById('dropdownMenu');
+                const arrow = document.getElementById('arrow');
+                menu.classList.toggle('hidden');
+                menu.classList.toggle('opacity-0');
+                menu.classList.toggle('translate-y-2');
+                arrow.classList.toggle('rotate-180');
+            }
+        </script>
+
+
+</body>
+
+</html>

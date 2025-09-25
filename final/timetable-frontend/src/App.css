@@ -1,0 +1,185 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+}
+
+.generate-btn {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.generate-btn:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.generate-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #ff4444;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #ffe6e6;
+  border-radius: 4px;
+}
+
+.timetable-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.batch-section {
+  margin-bottom: 40px;
+}
+
+.batch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.batch-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.export-btn, .print-btn {
+  background-color: #2196F3;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.export-btn:hover, .print-btn:hover {
+  background-color: #1976D2;
+}
+
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.timetable-table th {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px solid #ddd;
+}
+
+.timetable-table td {
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+  min-height: 60px;
+}
+
+.time-slot {
+  background-color: #f9f9f9;
+  padding: 8px;
+  font-weight: bold;
+  text-align: center;
+  width: 120px;
+}
+
+.period-code {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.time-range {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.period-cell {
+  padding: 8px;
+  height: 60px;
+  min-width: 140px;
+}
+
+.period-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.subject-name {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 2px;
+  color: #000;
+}
+
+.faculty-name {
+  font-size: 12px;
+  color: #444;
+  margin-bottom: 1px;
+}
+
+.classroom-name {
+  font-size: 11px;
+  color: #666;
+}
+
+.remaining-subjects {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 4px;
+}
+
+.remaining-subjects h3 {
+  margin: 0 0 10px 0;
+  color: #856404;
+}
+
+.remaining-item {
+  display: inline-block;
+  margin: 0 10px 5px 0;
+  padding: 4px 8px;
+  background-color: #ffc107;
+  color: #000;
+  border-radius: 3px;
+  font-size: 12px;
+}

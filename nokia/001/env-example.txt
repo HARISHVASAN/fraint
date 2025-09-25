@@ -1,0 +1,13 @@
+# Copy this to apps/mobile/.env and fill in your values
+
+# Supabase Configuration
+EXPO_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+
+# API Configuration
+EXPO_PUBLIC_API_URL=http://localhost:3000
+
+# App Configuration
+EXPO_PUBLIC_APP_NAME=Miles2Smiles
+EXPO_PUBLIC_APP_VERSION=1.0.0
+

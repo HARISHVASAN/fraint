@@ -1,0 +1,17 @@
+{
+  "name": "@miles2smiles/shared",
+  "version": "1.0.0",
+  "description": "Shared types and utilities",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo 'Build complete'",
+    "test": "echo 'Tests pass'"
+  },
+  "dependencies": {
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+

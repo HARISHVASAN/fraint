@@ -1,0 +1,423 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugade="clr-namespace:UiPath.GSuite.Activities.Drive.Enums;assembly=UiPath.GSuite.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C6883FA596E_v2_sub_generateChatCompletion_Create.Bundle;assembly=C6883FA596E_v2_sub_g.LE0wZgkwaS1f5WaX2K4Hm84" xmlns:uisape="clr-namespace:UiPath.IntelligentOCR.StudioWeb.Activities.PDF.ExtractPDFText;assembly=UiPath.IntelligentOCR.StudioWeb.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CA885B9B722_createOCR_Create.Bundle</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.PDF.ExtractPDFText</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.PDF</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.C6883FA596E_v2_sub_generateChatCompletion_Create.Bundle</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.GSuite.Activities.Drive.Enums</x:String>
+      <x:String>UiPath.GSuite.Activities.Enums</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>CA885B9B722_createOC.EgqV8CfDzM17ADUY2Jadpg3</AssemblyReference>
+      <AssemblyReference>UiPath.IntelligentOCR.StudioWeb.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>C6883FA596E_v2_sub_g.LE0wZgkwaS1f5WaX2K4Hm84</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="626.6666666666666,2525.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="RequirementsFile">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:String">C:\Users\Hp\Desktop\Resumes\Requirements.txt</Literal>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="DecisonReasoning" />
+      <Variable x:TypeArguments="x:String" Name="TextReq" />
+      <Variable x:TypeArguments="x:String" Name="ReqText" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:ForEachFileX DisplayName="For Each File in Folder" Filter="*.pdf" Folder="C:\Users\Hp\Desktop\Resumes" sap:VirtualizedContainerService.HintSize="556,2502.6666666666665" sap2010:WorkflowViewState.IdRef="ForEachFileX_1" IncludeSubDirectories="True" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+      <ui:ForEachFileX.Body>
+        <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
+          <ActivityAction.Argument1>
+            <DelegateInArgument x:TypeArguments="si:FileInfo" Name="CurrentFile" />
+          </ActivityAction.Argument1>
+          <ActivityAction.Argument2>
+            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+          </ActivityAction.Argument2>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,2210.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="PathFolder" />
+              <Variable x:TypeArguments="x:String" Name="FilePath" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uisape:ExtractPDFText FilePassword="{x:Null}" ApplyOcr="False" DisplayName="Extract PDF Text" sap:VirtualizedContainerService.HintSize="488,124" sap2010:WorkflowViewState.IdRef="ExtractPDFText_1" OcrEngine="UIPATH_DOCUMENT_OCR" PdfFile="[LocalResource.FromPath(CurrentFile.FullName)]" Text="[TextReq]" />
+            <ui:ReadTextFile File="{x:Null}" Content="[ReqText]" DisplayName="Read Text File" FileName="[RequirementsFile]" sap:VirtualizedContainerService.HintSize="488,114" sap2010:WorkflowViewState.IdRef="ReadTextFile_1" />
+            <isactr:ConnectorActivity Configuration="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" ConnectionId="0128a80f-f978-428b-8daa-a56883fa596e" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="488,428" sap2010:WorkflowViewState.IdRef="ConnectorActivity_3" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+              <isactr:ConnectorActivity.FieldObjects>
+                <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">gpt-4o-mini-2024-07-18</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">[String.Format("Read the text from the PDF{0} and the Text file{1}. The text file specifies the requirements for the software developer. Now check whether the candidate's resume(PDF file) satisfies the requirements. Return whetehr the candidate can be selected or rejected based on his/her resume.Return the message only in this format-Candidate name satisfies/not satisfy the requirements. Don't generate a large amount of text. Just conclude that candidate(specify with name) can satify the requiremnts or not.", TextReq, ReqText)]</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">None</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Double">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="n" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String">[DecisonReasoning]</OutArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+              </isactr:ConnectorActivity.FieldObjects>
+            </isactr:ConnectorActivity>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="488,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[DecisonReasoning]" />
+            <If Condition="[DecisonReasoning.Contains(&quot;satisfies&quot;)]" sap:VirtualizedContainerService.HintSize="488,1366" sap2010:WorkflowViewState.IdRef="If_1">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,1144.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="Email" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <isactr:ConnectorActivity Configuration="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" ConnectionId="0128a80f-f978-428b-8daa-a56883fa596e" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="452,428" sap2010:WorkflowViewState.IdRef="ConnectorActivity_4" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                    <isactr:ConnectorActivity.FieldObjects>
+                      <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[String.Format("Read the email of the candidate and return only the mail id from the resume document {0}. Just return the email ID no need of extra characters.", TextReq)]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                      <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                      <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                      <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                      <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">None</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                      <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                      <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                      <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                      <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">You are a helpful assistant</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Double">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="n" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String">[Email]</OutArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                    </isactr:ConnectorActivity.FieldObjects>
+                  </isactr:ConnectorActivity>
+                  <uga:GSuiteApplicationScope ApiKey="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" BucketId="{x:Null}" BucketName="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" CredentialID="{x:Null}" CredentialSecret="{x:Null}" Folder="{x:Null}" KeyPath="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" SecureCredentialSecret="{x:Null}" ServiceAccountEmail="{x:Null}" TimeoutMS="{x:Null}" UserEmail="{x:Null}" Account="sghvsantoshsr11a@gmail.com" AuthenticationType="OAuthClientID" BucketInputMode="Browse" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Google Workspace Scope" HasDomainWideAccesss="False" sap:VirtualizedContainerService.HintSize="452,656.6666666666666" sap2010:WorkflowViewState.IdRef="GSuiteApplicationScope_1" KeyType="JSON" OAuthClient="UIPATH" Password="notasecret" RuntimeItemInputMode="Browse" Services="Unselected" UseConnectionService="False" User="PleaseSelectAnAccountId">
+                    <uga:GSuiteApplicationScope.AuthenticationScopes>
+                      <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                    </uga:GSuiteApplicationScope.AuthenticationScopes>
+                    <uga:GSuiteApplicationScope.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="GSuiteScope" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,428" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uga:SendEmail AttachmentList="{x:Null}" Bcc="{x:Null}" Body="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" AuthScopesInvalid="False" DisplayName="Send Mail Message" sap:VirtualizedContainerService.HintSize="416,368" sap2010:WorkflowViewState.IdRef="SendEmail_2" IsDraft="False" IsHTML="False" Subject="Congratulations! You are shortlisted" To="[New String() {Email}]">
+                            <uga:SendEmail.Attachments>
+                              <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                            </uga:SendEmail.Attachments>
+                          </uga:SendEmail>
+                        </Sequence>
+                      </ActivityAction>
+                    </uga:GSuiteApplicationScope.Body>
+                    <uga:GSuiteApplicationScope.BucketFullPathBackup>
+                      <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" StoredValue="Browse">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </uga:GSuiteApplicationScope.BucketFullPathBackup>
+                    <uga:GSuiteApplicationScope.RuntimeItemFullPathBackup>
+                      <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" StoredValue="{x:Null}">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </uga:GSuiteApplicationScope.RuntimeItemFullPathBackup>
+                  </uga:GSuiteApplicationScope>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </ui:ForEachFileX.Body>
+    </ui:ForEachFileX>
+  </Sequence>
+</Activity>
